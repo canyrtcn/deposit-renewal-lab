@@ -1,0 +1,375 @@
+{
+  "decision_sha256": "60825f16b817c2d828367d51b7f8dbfeb8505af5aa054be7f03d527251561611",
+  "incremental_cost_try": "0",
+  "input_sha256": "747857f9497a40231c5433816d91d1743ed6578954a461ce6abc262dcee838ef",
+  "inputs": {
+    "balances": [
+      {
+        "group": "pool",
+        "principal": "100000000"
+      }
+    ],
+    "base": {
+      "assumptions": [
+        {
+          "group": "pool",
+          "offer": "s1",
+          "share": "0.6"
+        },
+        {
+          "group": "pool",
+          "offer": "s2",
+          "share": "0.8"
+        },
+        {
+          "group": "pool",
+          "offer": "s3",
+          "share": "0.9"
+        }
+      ],
+      "available": null,
+      "draw_after_renewal": true,
+      "funding_rate": "0.45",
+      "funding_term": {
+        "currency": "TRY",
+        "day_count": "ACT/365F",
+        "end": "2027-01-15",
+        "quote": "gross_annual_simple",
+        "start": "2026-12-14"
+      },
+      "id": "base",
+      "rate_locked": true
+    },
+    "offers": [
+      {
+        "id": "s1",
+        "rate": "0.35"
+      },
+      {
+        "id": "s2",
+        "rate": "0.38"
+      },
+      {
+        "id": "s3",
+        "rate": "0.4"
+      }
+    ],
+    "profile": {
+      "capacity": "25000000",
+      "institution": "A",
+      "max_rate": "0.5",
+      "min_rate": "0.3",
+      "min_retention": "0.75",
+      "step": "0.001",
+      "version": "1"
+    },
+    "renewal_term": {
+      "currency": "TRY",
+      "day_count": "ACT/365F",
+      "end": "2027-01-15",
+      "quote": "gross_annual_simple",
+      "start": "2026-12-14"
+    },
+    "required": [
+      "joint"
+    ],
+    "stresses": [
+      {
+        "assumptions": [
+          {
+            "group": "pool",
+            "offer": "s1",
+            "share": "0.5"
+          },
+          {
+            "group": "pool",
+            "offer": "s2",
+            "share": "0.7"
+          },
+          {
+            "group": "pool",
+            "offer": "s3",
+            "share": "0.8"
+          }
+        ],
+        "available": "20000000",
+        "draw_after_renewal": true,
+        "funding_rate": "0.47",
+        "funding_term": {
+          "currency": "TRY",
+          "day_count": "ACT/365F",
+          "end": "2027-01-15",
+          "quote": "gross_annual_simple",
+          "start": "2026-12-14"
+        },
+        "id": "joint",
+        "rate_locked": true
+      },
+      {
+        "assumptions": [
+          {
+            "group": "pool",
+            "offer": "s1",
+            "share": "0.5"
+          },
+          {
+            "group": "pool",
+            "offer": "s2",
+            "share": "0.7"
+          },
+          {
+            "group": "pool",
+            "offer": "s3",
+            "share": "0.8"
+          }
+        ],
+        "available": "15000000",
+        "draw_after_renewal": true,
+        "funding_rate": "0.47",
+        "funding_term": {
+          "currency": "TRY",
+          "day_count": "ACT/365F",
+          "end": "2027-01-15",
+          "quote": "gross_annual_simple",
+          "start": "2026-12-14"
+        },
+        "id": "severe",
+        "rate_locked": true
+      }
+    ]
+  },
+  "method": "single-term-try/1",
+  "results": {
+    "base": {
+      "binding": [
+        "min_retention",
+        "capacity"
+      ],
+      "capacity": "25000000",
+      "funding_rate": "0.45",
+      "id": "base",
+      "min_retained": "75000000",
+      "min_share": "0.75",
+      "outcomes": [
+        {
+          "annual_interest": null,
+          "annual_simple_rate": null,
+          "funded": "25000000",
+          "headroom": "-15000000",
+          "missing_groups": [],
+          "need": "40000000",
+          "offer": {
+            "id": "s1",
+            "rate": "0.35"
+          },
+          "period_cost": null,
+          "retained": "60000000",
+          "share": "0.6",
+          "uncovered": "15000000",
+          "violations": [
+            "below_min_retention",
+            "insufficient_capacity"
+          ]
+        },
+        {
+          "annual_interest": "39400000",
+          "annual_simple_rate": "0.394",
+          "funded": "20000000",
+          "headroom": "5000000",
+          "missing_groups": [],
+          "need": "20000000",
+          "offer": {
+            "id": "s2",
+            "rate": "0.38"
+          },
+          "period_cost": "3454246.5753424657534246575342465753424657534246575342465753424657534246575342466",
+          "retained": "80000000",
+          "share": "0.8",
+          "uncovered": "0",
+          "violations": []
+        },
+        {
+          "annual_interest": "40500000",
+          "annual_simple_rate": "0.405",
+          "funded": "10000000",
+          "headroom": "15000000",
+          "missing_groups": [],
+          "need": "10000000",
+          "offer": {
+            "id": "s3",
+            "rate": "0.4"
+          },
+          "period_cost": "3550684.9315068493150684931506849315068493150684931506849315068493150684931506849",
+          "retained": "90000000",
+          "share": "0.9",
+          "uncovered": "0",
+          "violations": []
+        }
+      ],
+      "total": "100000000"
+    },
+    "base_choice": {
+      "ranking": [
+        "s2",
+        "s3"
+      ],
+      "selected": "s2",
+      "status": "selected"
+    },
+    "protected_choice": {
+      "ranking": [
+        "s3"
+      ],
+      "selected": "s3",
+      "status": "selected"
+    },
+    "protection_cost": "96438.356164383561643835616438356164383561643835616438356164383561643835616438356",
+    "stresses": [
+      {
+        "binding": [
+          "capacity"
+        ],
+        "capacity": "20000000",
+        "funding_rate": "0.47",
+        "id": "joint",
+        "min_retained": "80000000",
+        "min_share": "0.8",
+        "outcomes": [
+          {
+            "annual_interest": null,
+            "annual_simple_rate": null,
+            "funded": "20000000",
+            "headroom": "-30000000",
+            "missing_groups": [],
+            "need": "50000000",
+            "offer": {
+              "id": "s1",
+              "rate": "0.35"
+            },
+            "period_cost": null,
+            "retained": "50000000",
+            "share": "0.5",
+            "uncovered": "30000000",
+            "violations": [
+              "below_min_retention",
+              "insufficient_capacity"
+            ]
+          },
+          {
+            "annual_interest": null,
+            "annual_simple_rate": null,
+            "funded": "20000000",
+            "headroom": "-10000000",
+            "missing_groups": [],
+            "need": "30000000",
+            "offer": {
+              "id": "s2",
+              "rate": "0.38"
+            },
+            "period_cost": null,
+            "retained": "70000000",
+            "share": "0.7",
+            "uncovered": "10000000",
+            "violations": [
+              "below_min_retention",
+              "insufficient_capacity"
+            ]
+          },
+          {
+            "annual_interest": "41400000",
+            "annual_simple_rate": "0.414",
+            "funded": "20000000",
+            "headroom": "0",
+            "missing_groups": [],
+            "need": "20000000",
+            "offer": {
+              "id": "s3",
+              "rate": "0.4"
+            },
+            "period_cost": "3629589.041095890410958904109589041095890410958904109589041095890410958904109589",
+            "retained": "80000000",
+            "share": "0.8",
+            "uncovered": "0",
+            "violations": []
+          }
+        ],
+        "total": "100000000"
+      },
+      {
+        "binding": [
+          "capacity"
+        ],
+        "capacity": "15000000",
+        "funding_rate": "0.47",
+        "id": "severe",
+        "min_retained": "85000000",
+        "min_share": "0.85",
+        "outcomes": [
+          {
+            "annual_interest": null,
+            "annual_simple_rate": null,
+            "funded": "15000000",
+            "headroom": "-35000000",
+            "missing_groups": [],
+            "need": "50000000",
+            "offer": {
+              "id": "s1",
+              "rate": "0.35"
+            },
+            "period_cost": null,
+            "retained": "50000000",
+            "share": "0.5",
+            "uncovered": "35000000",
+            "violations": [
+              "below_min_retention",
+              "insufficient_capacity"
+            ]
+          },
+          {
+            "annual_interest": null,
+            "annual_simple_rate": null,
+            "funded": "15000000",
+            "headroom": "-15000000",
+            "missing_groups": [],
+            "need": "30000000",
+            "offer": {
+              "id": "s2",
+              "rate": "0.38"
+            },
+            "period_cost": null,
+            "retained": "70000000",
+            "share": "0.7",
+            "uncovered": "15000000",
+            "violations": [
+              "below_min_retention",
+              "insufficient_capacity"
+            ]
+          },
+          {
+            "annual_interest": null,
+            "annual_simple_rate": null,
+            "funded": "15000000",
+            "headroom": "-5000000",
+            "missing_groups": [],
+            "need": "20000000",
+            "offer": {
+              "id": "s3",
+              "rate": "0.4"
+            },
+            "period_cost": null,
+            "retained": "80000000",
+            "share": "0.8",
+            "uncovered": "5000000",
+            "violations": [
+              "insufficient_capacity"
+            ]
+          }
+        ],
+        "total": "100000000"
+      }
+    ]
+  },
+  "schema": 1,
+  "scope": "assumption_based_simulation",
+  "selection_policy": "min_base_cost_then_higher_base_retention_lower_rate_id"
+}

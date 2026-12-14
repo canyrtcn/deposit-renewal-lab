@@ -1,0 +1,4 @@
+code;name;currency;frequency;rate_type;unit;observed_on;published_at;revision;value;vintage
+TP.TRYTAS.MT02;3 Aya Kadar Vadeli (TL Tasarruf Mevduatı, Akım, %);TRY;weekly;compound;percent;2026-11-27;2026-12-03T14:30:00+03:00;1;44,90;synthetic
+TP.TRYTAS.MT02;3 Aya Kadar Vadeli (TL Tasarruf Mevduatı, Akım, %);TRY;weekly;compound;percent;2026-12-04;2026-12-10T14:30:00+03:00;1;45,00;synthetic
+TP.TRYTAS.MT02;3 Aya Kadar Vadeli (TL Tasarruf Mevduatı, Akım, %);TRY;weekly;compound;percent;2026-12-04;2026-12-11T10:00:00+03:00;2;45,10;synthetic

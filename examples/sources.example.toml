@@ -1,0 +1,21 @@
+# Only local operators control this file. Values name environment variables,
+# never connection strings, bearer tokens, usernames, or passwords.
+[sources.treasury]
+kind = "sqlite"
+path_env = "DRL_SQLITE_PATH"
+relation = "renewals"
+date_column = "as_of"
+
+[sources.finance]
+kind = "rest"
+url_env = "DRL_REST_URL"
+token_env = "DRL_REST_TOKEN"
+# Enable only for the documented paginated envelope and unique integer key.
+# page_key = "row_id"
+
+# No built-in enterprise driver. Register an audited ReadOnlyAdapter first.
+[sources.warehouse]
+kind = "postgresql"
+dsn_env = "DRL_PG_DSN"
+relation = "renewals"
+date_column = "as_of"

@@ -1,0 +1,90 @@
+name: Verify local builds
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    if: github.ref_type != 'tag'
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    env:
+      PYTHONUTF8: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803  # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6
+        with:
+          python-version: "3.12"
+      - name: Install test extras on the disposable runner
+        run: python -m pip install --no-cache-dir ".[web,ai,desktop,research,benchmark,excel,parquet,ui-test]"
+      - run: python -W error::ResourceWarning -m unittest discover
+      - run: python -m release_tools.verify
+      - run: python -m tests.stress_matrix
+      - run: python -m tests.review_matrix
+      - run: python -I -B -X utf8 start.py --self-test
+      - name: Locate setup-python for the isolated Windows smoke test
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: '"DRL_CI_PYTHON=$((Get-Command python.exe).Source)" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8'
+      - name: Build and smoke-test an extracted native package with a disposable key
+        run: python -m release_tools.build --output dist/runner-ci
+      - name: Linux menu smoke test in a temporary XDG directory
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          export XDG_DATA_HOME="$RUNNER_TEMP/Menu test"
+          dist/runner-ci/portable/install-menu.sh
+          grep -F "Terminal=false" "$XDG_DATA_HOME/applications/deposit-renewal-lab.desktop"
+      - name: Headless dashboard and host integration
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          foreach ($suite in "headless","workspace_headless","studio_headless","center_headless","desk_headless","visual_headless","chat_headless","assistant_headless","product_views","readme_headless") {
+            python -m "tests.$suite" --keep "$env:RUNNER_TEMP/screens/$suite"
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          }
+          # Bind the runner's temporary Python install using its native discovery key.
+          $reg = 'HKCU:\Software\Python\PythonCore\3.12\InstallPath'
+          New-Item -Path $reg -Force | Out-Null
+          New-ItemProperty -Path $reg -Name ExecutablePath -Value $env:DRL_CI_PYTHON -Force | Out-Null
+          python -m tests.launch_headless dist/runner-ci/portable/DepositRenewalLab.exe --keep "$env:RUNNER_TEMP/screens"
+
+
+  verify-tag:
+    if: github.ref_type == 'tag'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803  # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6
+        with:
+          python-version: "3.13"
+      - name: Check tag against package and project versions
+        run: |
+          python - <<'PY'
+          import os, tomllib
+          from pathlib import Path
+          from deposit_renewal import __version__
+          project = tomllib.loads(Path("pyproject.toml").read_text(encoding="utf8"))["project"]
+          if project["version"] != __version__ or os.environ["GITHUB_REF_NAME"] != "v" + __version__:
+              raise SystemExit("Version mismatch")
+          PY
+      - run: python -m pip install --no-cache-dir ".[web,ai,desktop,research,benchmark,excel,parquet,ui-test]"
+      - run: python -B -m release_tools.verify
+      - run: python -B -W error::ResourceWarning -m unittest discover

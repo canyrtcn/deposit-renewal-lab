@@ -1,0 +1,25 @@
+{
+  "owner": "TCMB",
+  "use": "https://evds3.tcmb.gov.tr/igmevdsms-dis/documents/showDocument?docId=18",
+  "vintage": "latest_only",
+  "coverage_through": "2026-12-04",
+  "as_of": "2026-12-12T20:10:30.303132+00:00",
+  "deposit": {
+    "url": "https://evds3.tcmb.gov.tr/charts/portlet/Njk4YjFkODBkNmMwM2YxNDg2MjQ0ZmUx/tr",
+    "response_utf8_sha256": "d313f10d4e875eb952cbf182d2a0f0da81277367bfca09535e0c74a658c732f8",
+    "acquired_utc": "2026-12-12T20:10:30.303132+00:00",
+    "code": "TP.TRYTAS.MT02",
+    "count": 257,
+    "csv_sha256": "e68e74802b770ae1a136c2bb1c3ff14cdf460c56949a583eaacb63186d2ffc8d",
+    "normalized_sha256": "8a5076760df2b54fad0b4fd7415c4a5ff078b0a0eaebc4d5c732f34497e5c064"
+  },
+  "repo": {
+    "url": "https://tcmb.gov.tr/wps/wcm/connect/tr/tcmb%2Btr/main%2Bmenu/temel%2Bfaaliyetler/para%2Bpolitikasi/merkez%2Bbankasi%2Bfaiz%2Boranlari/1%2Bhafta%2Brepo",
+    "html_sha256": "e18a40e0c4dbc20c87ff644655c18d60ab8f808b458cf138746e1a19445ccc33",
+    "acquired_utc": "2026-12-12T20:10:12.612229+00:00",
+    "code": "TCMB.REPO.1W",
+    "count": 25,
+    "csv_sha256": "aa834b3c225fceb22075ad5421a78ba5bde8fa91ec69aa78b63cfe66dc9d644f",
+    "normalized_sha256": "8b56ecaf9e2f796a5ca4a5924e63880f55c779ada25aa2f96ff210e55ef4ccc9"
+  }
+}

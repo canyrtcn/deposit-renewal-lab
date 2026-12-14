@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="163" height="24" viewBox="0 0 163 24" role="img" aria-labelledby="title" font-family="Arial, Helvetica, sans-serif">
+<title id="title">License Apache-2.0</title>
+<rect x="0" y="0" width="163" height="24" fill="#102f2e" rx="0"/>
+<rect x="71" y="0" width="92" height="24" fill="#475d65" rx="0"/>
+<text x="35.5" y="16.4" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle" data-end="71">License</text>
+<text x="117.0" y="16.4" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle" data-end="163">Apache-2.0</text>
+</svg>

@@ -1,0 +1,110 @@
+/* Model Studio shares the shell palette, motion switch and number typography. */
+#studioDialog{width:min(1170px,95vw);max-height:94dvh;background:var(--canvas);border-radius:3px;overscroll-behavior:contain}
+#studioDialog,#insights,.toolPanel{overflow-wrap:anywhere;min-width:0}
+.labHeader,.labFooter{position:sticky;background:var(--panel);padding:16px 24px;z-index:3}
+.labHeader{top:0;border-bottom:1px solid var(--line)}
+.labFooter{bottom:0;border-top:1px solid var(--line);display:flex;gap:14px;align-items:center;justify-content:space-between}
+.labFooter button{flex:none}
+.labStatus{color:var(--muted);font-size:13px}
+.labHead,.labActions,.labRow,.labAxis,.labLegend,.labRead{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.labHead,.labRow,.labAxis{justify-content:space-between}
+.labHead h2,.labHead h3{margin:0;margin-right:auto}
+.labHead h2{font-size:20px;letter-spacing:-.5px}
+.labActions{gap:6px;margin:12px 0 5px}
+.labActions button,.labHead button{padding:7px 11px;font-size:12px;background:var(--box)}
+.labActions button.picked,.labHead button.picked,.labTag{background:var(--tint);color:var(--blue);border-color:var(--blue)}
+.labTag{padding:5px 11px;border-radius:3px;font-size:12px}
+.studioGrid{display:grid;grid-template-columns:minmax(0, .95fr) minmax(0,1.2fr);gap:18px;align-items:start;padding:18px}
+.labBlock,.labPreview,.approval{background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:20px;min-width:0}
+.labBlock+.labBlock{margin-top:14px}
+.labInputs{min-width:0}
+.labPreview{background:var(--panel);position:sticky;top:150px;scroll-margin-top:156px}
+.labGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:center}
+#studioDialog h3,#insights h3,.toolPanel h3{margin:4px 0 10px;font-size:15px;letter-spacing:-.2px}
+#studioDialog p,.labPreview small,#insights small,.toolPanel small,#studioDialog small{font-size:12px;color:var(--muted);line-height:1.65}
+#studioDialog label{margin-block:9px;font-size:12px;min-width:0}
+#studioDialog input:not([type=checkbox]),#studioDialog select{width:100%;min-width:0;margin-top:5px;background:var(--box);font-size:14px;padding:9px 11px}
+#studioDialog input[type=file]{margin-bottom:10px;font-size:12px}
+#studioDialog input[type=checkbox]{flex:none}
+#lab-expression{font-family:Consolas,monospace}
+#studioDialog .warn,.warn{color:var(--hot)}
+#studioDialog .labGood,#insights .labGood,.toolPanel .labGood{color:var(--cyan)}
+#studioDialog details,.toolPanel details,.modelChart details{margin:10px 0;font-size:12px}
+#studioDialog summary,.toolPanel summary,.modelChart summary{font-size:12px;color:var(--blue);padding:4px 0}
+.labInfo{color:var(--blue);cursor:help}
+#studioDialog code,.toolPanel code{display:block;font-size:12px;background:var(--box);padding:8px;margin:6px 0;border-radius:3px;white-space:pre-wrap}
+.equation{font:italic 26px/1.45 Cambria,Georgia,serif;letter-spacing:1px;color:var(--blue);text-align:center;border-radius:3px;margin:12px 0;padding:14px;background:var(--box);border:1px solid var(--line)}
+.equation span{padding-inline:2px;cursor:help}
+.equation span:hover,.equation span:focus{color:var(--cyan);text-decoration:underline dotted}
+.labRow{color:var(--muted);font-size:13px;padding:5px 0;gap:4px}
+.labRow b{font-weight:600;color:var(--ink);margin-left:auto;text-align:right}
+.labRow[title]{cursor:help}
+#report #insights{order:3}
+.labPlot{margin-block:14px;min-width:0;background:var(--panel);border-radius:3px}
+.labFrame{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px}
+.labFrame svg{width:100%;height:176px;stroke:none;overflow:visible}
+.labFrame circle{cursor:crosshair;transition:stroke-width .26s}
+.labFrame circle:hover,.labFrame circle:focus{stroke:var(--ink);stroke-width:3}
+.labScale{font-size:11px;display:flex;flex-direction:column;justify-content:space-between;align-items:end;padding:8px 0;color:var(--muted);max-width:85px}
+.labLegend,.labRead{font-size:12px;justify-content:center;gap:7px 15px}
+.labRead{padding:9px;background:var(--box);border-radius:3px}
+.labLegend span:first-child,.labRead span:first-of-type{color:var(--cyan)}
+.labLegend span:nth-child(2),.labRead span:nth-of-type(2){color:var(--blue)}
+.labLegend span:before{content:"";background:currentColor;width:8px;height:8px;display:inline-block;border-radius:50%;margin-right:6px}
+.labAxis{font-size:11px;color:var(--muted);margin:2px 0 7px;gap:3px}
+.labMeter{background:var(--line);height:9px;border-radius:3px;margin:0 0 9px}
+.labMeter svg{display:block;stroke:none;width:100%;height:9px;animation:reveal .55s both}
+.labLine{animation:traceLine .75s both}
+@keyframes traceLine{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.labHeat{margin-top:10px}
+.labHeat table{table-layout:fixed;border-collapse:separate;border-spacing:4px;margin:0 -4px;width:calc(100% + 8px)}
+.labHeat table tr{display:table-row;border:none;padding:0}
+.labHeat table tr>*{display:table-cell;min-width:0;padding:9px 3px;font-size:12px;text-align:center;border:0;white-space:normal;border-radius:3px;vertical-align:middle}
+.labHeat th{color:var(--muted)}
+.labHeat td{animation:arrive .5s both;cursor:help}
+.labHeat .pass{color:var(--cyan);background:#18c5ad1a}
+.labHeat .low{color:var(--blue);background:var(--tint)}
+.labHeat .fail{color:var(--hot);background:#fa547a1c}
+.coach:not(:empty),.approval{padding:13px;background:var(--box);border:1px solid var(--line);margin-top:15px;font-size:13px;line-height:1.65;border-radius:3px}
+.coach ol{padding-left:21px;margin:8px 0}
+.coach li::marker{color:var(--blue);font-weight:700}
+#toolPicker{font-size:12px;width:100%;margin:0 0 9px;color:var(--blue);padding:7px 10px}
+#follow{margin-bottom:8px}
+.toolPanel{padding:12px 0}
+.toolPanel .labFrame svg{height:125px}
+.toolPanel .labActions button{font-size:11px;padding:6px 9px}
+.toolPanel .labGrid{gap:6px}
+.toolPanel .labRow{font-size:12px}
+.toolPanel .labFeedback{color:var(--hot)}
+.toolPanel .labHeat table tr>*{font-size:11px;padding:6px 1px;overflow-wrap:anywhere}
+#cliBox{margin-top:18px;overflow-wrap:anywhere}
+#cliBox summary{color:var(--blue);padding:10px 0}
+#cliArea .labBlock{background:var(--box);padding:14px}
+#cliArea input:not([type=checkbox]){width:100%;margin-bottom:8px}
+
+@media(max-width:1260px){.nav{gap:12px}.navEnd .local{display:none}nav button{padding-inline:8px}}
+@media(min-width:901px) and (max-width:1060px){nav button{font-size:12px;padding-inline:6px}.navEnd button{padding-inline:6px}nav button svg{display:none}}
+@media(max-width:800px){
+ .studioGrid{grid-template-columns:minmax(0,1fr);padding:10px;gap:10px}
+ .labPreview{position:static;scroll-margin-top:180px}
+ .labBlock,.labPreview{padding:13px}
+ .labHeader,.labFooter{padding:10px 12px}
+ .labHead h2{font-size:16px}
+ .labActions{gap:4px}
+ .labActions button,.labHead button{font-size:11px;padding:6px 8px}
+ .labStatus{font-size:11px}.labFooter button{max-width:47%;font-size:12px}
+ .labHeat table tr>*{font-size:11px}
+ .labScale,.labAxis{font-size:10px}
+ .labTag{font-size:10px;padding:4px 6px}
+ nav button{white-space:normal;min-width:0}
+}
+@media(max-width:510px){
+ .fullscreen #follow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;overflow:visible}
+ .fullscreen #follow button{min-width:0;font-size:10px;padding:6px;justify-content:center}
+ .fullscreen #follow svg{display:none}
+ nav button{font-size:10px;padding-inline:0}
+ .fullscreen #toolPicker{margin-bottom:5px;padding:5px 8px}
+ #studioDialog .labHeader .labHead{gap:4px}
+ #studioDialog .labActions{margin-top:6px}
+ .labFrame svg{height:135px}
+}

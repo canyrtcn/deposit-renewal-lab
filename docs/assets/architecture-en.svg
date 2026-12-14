@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Three inputs, three distinct roles</title>
+<rect x="0" y="0" width="1200" height="760" fill="#fcfcf9" rx="0"/>
+<rect x="0" y="0" width="1200" height="105" fill="#102f2e" rx="0"/>
+<rect x="38" y="24" width="5" height="57" fill="#6ed8b4" rx="0"/>
+<text x="60" y="40" font-size="17" fill="#a3e2cc" font-weight="700" text-anchor="start" data-end="1160">DEPOSIT RENEWAL LAB    /    SYSTEM MAP</text>
+<text x="58" y="80" font-size="35" fill="#ffffff" font-weight="700" text-anchor="start" data-end="1030">Three inputs, three distinct roles</text>
+<text x="1158" y="68" font-size="23" fill="#c5eee2" font-weight="700" text-anchor="end" data-end="1160">02 / 03</text>
+<rect x="40" y="129" width="1120" height="78" fill="#ddf2e9" rx="10"/>
+<g transform="translate(65 153)">
+<path d="M0 1 H30 V21 H0 Z M15 21 V28 M7 28 H23" fill="none" stroke="#0a5147" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="118" y="177" font-size="24" fill="#0a5147" font-weight="700" text-anchor="start" data-end="333">Control Center</text>
+<path d="M343 168 H395 m-9 -7 l9 7 -9 7" fill="none" stroke="#007563" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="415" y="177" font-size="23" fill="#102f2e" font-weight="700" text-anchor="start" data-end="672">Local HTTP API</text>
+<path d="M666 168 H716 m-9 -7 l9 7 -9 7" fill="none" stroke="#007563" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="742" y="177" font-size="23" fill="#102f2e" font-weight="700" text-anchor="start" data-end="1160">Browser workspace</text>
+<text x="40" y="252" font-size="18" fill="#405955" font-weight="700" text-anchor="start" data-end="1160">01   INPUT</text>
+<text x="429" y="252" font-size="18" fill="#405955" font-weight="700" text-anchor="start" data-end="1160">02   LOCAL CHECK</text>
+<text x="817" y="252" font-size="18" fill="#405955" font-weight="700" text-anchor="start" data-end="1160">03   OUTPUT</text>
+<rect x="40" y="272" width="341" height="126" fill="#ffffff" rx="10" stroke="#cddbd5" stroke-width="1.5"/>
+<g transform="translate(58 290)">
+<path d="M0 1 H17 L24 8 V29 H0 Z M16 1 V9 H24 M5 15 H18 M5 21 H15" fill="none" stroke="#007563" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="104" y="312" font-size="22" fill="#102f2e" font-weight="700" text-anchor="start" data-end="372">Maturing balances</text>
+<text x="59" y="351" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="371">CSV · JSON · Excel</text>
+<text x="59" y="379" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="371">SQLite · Parquet · REST</text>
+<path d="M389 335 H419 m-9 -7 l9 7 -9 7" fill="none" stroke="#007563" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="429" y="272" width="340" height="126" fill="#0a5147" rx="10"/>
+<g transform="translate(447 290)">
+<path d="M0 1 H26 V29 H0 Z M5 7 H21 M6 15 H8 M17 15 H19 M6 22 H8 M17 22 H19" fill="none" stroke="#a6e3cb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="493" y="312" font-size="22" fill="#ffffff" font-weight="700" text-anchor="start" data-end="760">Pricing engine</text>
+<text x="448" y="351" font-size="20" fill="#e1f3ec" font-weight="400" text-anchor="start" data-end="759">Map fields and units.</text>
+<text x="448" y="379" font-size="20" fill="#e1f3ec" font-weight="400" text-anchor="start" data-end="759">Check limits and costs.</text>
+<path d="M777 335 H807 m-9 -7 l9 7 -9 7" fill="none" stroke="#007563" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="817" y="272" width="343" height="126" fill="#ffffff" rx="10" stroke="#cddbd5" stroke-width="1.5"/>
+<g transform="translate(835 290)">
+<path d="M0 6 C0 -1 30 -1 30 6 V24 C30 31 0 31 0 24 Z M0 6 C0 13 30 13 30 6 M0 15 C0 22 30 22 30 15" fill="none" stroke="#007563" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="881" y="312" font-size="22" fill="#102f2e" font-weight="700" text-anchor="start" data-end="1151">Decision record</text>
+<text x="836" y="351" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="1150">Review offers and save</text>
+<text x="836" y="379" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="1150">the decision in SQLite.</text>
+<rect x="40" y="413" width="341" height="126" fill="#ffffff" rx="10" stroke="#cddbd5" stroke-width="1.5"/>
+<g transform="translate(58 431)">
+<path d="M0 9 L15 0 30 9 H0 M2 27 H28 M6 13 V22 M15 13 V22 M24 13 V22" fill="none" stroke="#007563" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="104" y="453" font-size="22" fill="#102f2e" font-weight="700" text-anchor="start" data-end="372">Market rates</text>
+<text x="59" y="492" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="371">TCMB repo · EVDS</text>
+<text x="59" y="520" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="371">Dated CSV releases</text>
+<path d="M389 476 H419 m-9 -7 l9 7 -9 7" fill="none" stroke="#007563" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="429" y="413" width="340" height="126" fill="#0a5147" rx="10"/>
+<g transform="translate(447 431)">
+<path d="M15 1 A14 14 0 1 0 15.01 1 M15 7 V15 L22 19" fill="none" stroke="#a6e3cb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="493" y="453" font-size="22" fill="#ffffff" font-weight="700" text-anchor="start" data-end="760">As-of filter</text>
+<text x="448" y="492" font-size="20" fill="#e1f3ec" font-weight="400" text-anchor="start" data-end="759">Publication and revision</text>
+<text x="448" y="520" font-size="20" fill="#e1f3ec" font-weight="400" text-anchor="start" data-end="759">must be known in time.</text>
+<path d="M777 476 H807 m-9 -7 l9 7 -9 7" fill="none" stroke="#007563" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="817" y="413" width="343" height="126" fill="#ffffff" rx="10" stroke="#cddbd5" stroke-width="1.5"/>
+<g transform="translate(835 431)">
+<path d="M0 26 H30 M1 26 V2 M5 19 L12 11 18 15 29 4" fill="none" stroke="#007563" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="881" y="453" font-size="22" fill="#102f2e" font-weight="700" text-anchor="start" data-end="1151">Market context</text>
+<text x="836" y="492" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="1150">Compare on one basis.</text>
+<text x="836" y="520" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="1150">Hide stale benchmarks.</text>
+<rect x="40" y="554" width="341" height="126" fill="#ffffff" rx="10" stroke="#cddbd5" stroke-width="1.5"/>
+<g transform="translate(58 572)">
+<path d="M0 2 H10 L15 6 20 2 H30 V26 H20 L15 29 10 26 H0 Z M15 6 V28" fill="none" stroke="#007563" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="104" y="594" font-size="22" fill="#102f2e" font-weight="700" text-anchor="start" data-end="372">Realized renewals</text>
+<text x="59" y="633" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="371">Amounts, offer rate and</text>
+<text x="59" y="661" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="371">date first known</text>
+<path d="M389 617 H419 m-9 -7 l9 7 -9 7" fill="none" stroke="#007563" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="429" y="554" width="340" height="126" fill="#0a5147" rx="10"/>
+<g transform="translate(447 572)">
+<path d="M1 4 L15 0 29 4 V13 Q29 22 15 30 Q1 22 1 13 Z M8 14 L13 19 22 10" fill="none" stroke="#a6e3cb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="493" y="594" font-size="22" fill="#ffffff" font-weight="700" text-anchor="start" data-end="760">Model Studio</text>
+<text x="448" y="633" font-size="20" fill="#e1f3ec" font-weight="400" text-anchor="start" data-end="759">Fit on earlier dates.</text>
+<text x="448" y="661" font-size="20" fill="#e1f3ec" font-weight="400" text-anchor="start" data-end="759">Score on later dates.</text>
+<path d="M777 617 H807 m-9 -7 l9 7 -9 7" fill="none" stroke="#007563" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="817" y="554" width="343" height="126" fill="#ffffff" rx="10" stroke="#cddbd5" stroke-width="1.5"/>
+<g transform="translate(835 572)">
+<path d="M0 1 H17 L24 8 V29 H0 Z M16 1 V9 H24 M5 15 H18 M5 21 H15" fill="none" stroke="#007563" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="881" y="594" font-size="22" fill="#102f2e" font-weight="700" text-anchor="start" data-end="1151">Model proposal</text>
+<text x="836" y="633" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="1150">Review before approval.</text>
+<text x="836" y="661" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="1150">Keep prior versions.</text>
+<text x="40" y="729" font-size="22" fill="#102f2e" font-weight="700" text-anchor="start" data-end="1160">Market data adds context. The pricing engine works without it.</text>
+</svg>

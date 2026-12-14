@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="751" viewBox="0 0 1200 751" role="img" aria-labelledby="title" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Who calculates the answer?</title>
+<rect x="0" y="0" width="1200" height="751" fill="#fcfcf9" rx="0"/>
+<rect x="0" y="0" width="1200" height="105" fill="#102f2e" rx="0"/>
+<rect x="38" y="24" width="5" height="57" fill="#6ed8b4" rx="0"/>
+<text x="60" y="40" font-size="17" fill="#a3e2cc" font-weight="700" text-anchor="start" data-end="1160">DEPOSIT RENEWAL LAB    /    ASSISTANT &amp; VERIFICATION</text>
+<text x="58" y="80" font-size="35" fill="#ffffff" font-weight="700" text-anchor="start" data-end="1030">Who calculates the answer?</text>
+<text x="1158" y="68" font-size="23" fill="#c5eee2" font-weight="700" text-anchor="end" data-end="1160">03 / 03</text>
+<rect x="40" y="130" width="1120" height="72" fill="#e6eee9" rx="9"/>
+<g transform="translate(63 151)">
+<path d="M0 1 H30 V21 H14 L5 28 V21 H0 Z M7 9 H23 M7 14 H18" fill="none" stroke="#0a5147" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="116" y="175" font-size="25" fill="#102f2e" font-weight="700" text-anchor="start" data-end="1160">“What if joint stress capacity falls to TRY 18 million?”</text>
+<rect x="40" y="226" width="256" height="166" fill="#ffffff" rx="10" stroke="#cddbd5" stroke-width="1.5"/>
+<text x="60" y="262" font-size="18" fill="#007563" font-weight="700" text-anchor="start" data-end="1160">01</text>
+<text x="60" y="302" font-size="24" fill="#102f2e" font-weight="700" text-anchor="start" data-end="288">Route</text>
+<text x="60" y="342" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="285">Local intent or</text>
+<text x="60" y="369" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="285">optional provider</text>
+<path d="M301 310 H322 m-9 -7 l9 7 -9 7" fill="none" stroke="#007563" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="328" y="226" width="256" height="166" fill="#ffffff" rx="10" stroke="#cddbd5" stroke-width="1.5"/>
+<text x="348" y="262" font-size="18" fill="#007563" font-weight="700" text-anchor="start" data-end="1160">02</text>
+<text x="348" y="302" font-size="24" fill="#102f2e" font-weight="700" text-anchor="start" data-end="576">Validate</text>
+<text x="348" y="342" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="573">Tool, scenario and</text>
+<text x="348" y="369" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="573">arguments agree</text>
+<path d="M589 310 H610 m-9 -7 l9 7 -9 7" fill="none" stroke="#007563" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="616" y="226" width="256" height="166" fill="#0a5147" rx="10"/>
+<text x="636" y="262" font-size="18" fill="#ace4d0" font-weight="700" text-anchor="start" data-end="1160">03</text>
+<text x="636" y="302" font-size="24" fill="#ffffff" font-weight="700" text-anchor="start" data-end="864">Compute locally</text>
+<text x="636" y="342" font-size="20" fill="#d6f9ec" font-weight="400" text-anchor="start" data-end="861">Need 20 − limit 18</text>
+<text x="636" y="369" font-size="20" fill="#d6f9ec" font-weight="400" text-anchor="start" data-end="861">= TRY 2m short</text>
+<path d="M877 310 H898 m-9 -7 l9 7 -9 7" fill="none" stroke="#007563" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="904" y="226" width="256" height="166" fill="#ffffff" rx="10" stroke="#cddbd5" stroke-width="1.5"/>
+<text x="924" y="262" font-size="18" fill="#007563" font-weight="700" text-anchor="start" data-end="1160">04</text>
+<text x="924" y="302" font-size="24" fill="#102f2e" font-weight="700" text-anchor="start" data-end="1152">Show evidence</text>
+<text x="924" y="342" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="1149">Preview only.</text>
+<text x="924" y="369" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="1149">No saved changes.</text>
+<path d="M456 392 V416" fill="none" stroke="#8b4616" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="416" width="1120" height="66" fill="#f9ebd7" rx="8"/>
+<text x="62" y="457" font-size="21" fill="#8b4616" font-weight="700" text-anchor="start" data-end="1160">If validation fails</text>
+<text x="300" y="457" font-size="21" fill="#102f2e" font-weight="400" text-anchor="start" data-end="1160">Discard model output. Use a safe local tool or ask for clarification.</text>
+<text x="40" y="539" font-size="27" fill="#102f2e" font-weight="700" text-anchor="start" data-end="1160">How the result is checked</text>
+<path d="M40 561 h544" fill="none" stroke="#cddbd5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(45 584)">
+<path d="M0 1 H26 V29 H0 Z M5 7 H21 M6 15 H8 M17 15 H19 M6 22 H8 M17 22 H19" fill="none" stroke="#007563" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="98" y="594" font-size="22" fill="#102f2e" font-weight="700" text-anchor="start" data-end="1160">Independent arithmetic</text>
+<text x="98" y="622" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="1160">Recompute cost and gap.</text>
+<path d="M616 561 h544" fill="none" stroke="#cddbd5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(621 584)">
+<path d="M1 4 L15 0 29 4 V13 Q29 22 15 30 Q1 22 1 13 Z M8 14 L13 19 22 10" fill="none" stroke="#007563" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="674" y="594" font-size="22" fill="#102f2e" font-weight="700" text-anchor="start" data-end="1160">Scenario invariants</text>
+<text x="674" y="622" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="1160">Reject any ineligible winner.</text>
+<path d="M40 646 h544" fill="none" stroke="#cddbd5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(45 669)">
+<path d="M0 1 H30 V21 H14 L5 28 V21 H0 Z M7 9 H23 M7 14 H18" fill="none" stroke="#007563" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="98" y="679" font-size="22" fill="#102f2e" font-weight="700" text-anchor="start" data-end="1160">AI guardrails</text>
+<text x="98" y="707" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="1160">Reject wrong calls and secrets.</text>
+<path d="M616 646 h544" fill="none" stroke="#cddbd5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(621 669)">
+<path d="M0 1 H30 V21 H0 Z M15 21 V28 M7 28 H23" fill="none" stroke="#007563" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="674" y="679" font-size="22" fill="#102f2e" font-weight="700" text-anchor="start" data-end="1160">Headless Chrome · CDP</text>
+<text x="674" y="707" font-size="20" fill="#405955" font-weight="400" text-anchor="start" data-end="1160">Check charts, themes and overflow.</text>
+</svg>

@@ -1,0 +1,3 @@
+[
+  {"name":"Portföy TR","locale":"tr","columns":{"group":"Grup","principal":"Anapara","offer":"Teklif","rate":"Faiz","retention":"Yenileme","joint":"Birleşik","severe":"Ağır"},"units":{"rate":"percent","retention":"percent","joint":"percent","severe":"percent"},"ignored":[]}
+]

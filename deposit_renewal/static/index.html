@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="darkreader-lock">
+<meta name="color-scheme" content="only light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deposit renewal · Deposit Renewal Lab</title>
+<link rel="icon" href="/mark.svg">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/workspace.css">
+<link rel="stylesheet" href="/studio.css">
+<script src="/locale.js" defer></script>
+<script src="/host.js" defer></script>
+<script src="/audit.js" defer></script>
+<script src="/review.js" defer></script>
+<script src="/market.js" defer></script>
+<script src="/app.js" defer></script>
+<script src="/workspace.js" defer></script>
+<script src="/chat.js" defer></script>
+<script src="/assistant.js" defer></script>
+<script src="/charts.js" defer></script>
+<script src="/cards.js" defer></script>
+<script src="/studio.js" defer></script>
+<script src="/bridges.js" defer></script>
+<link rel="stylesheet" href="/desk.css">
+<link rel="stylesheet" href="/workbench.css">
+<script src="/desk.js" defer></script><script src="/tools-ui.js" defer></script>
+</head>
+<body>
+<svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></symbol>
+ <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4L19 5"/></symbol>
+ <symbol id="i-calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 7h8M8 11h.3m3.6 0h.3m3.6 0h.3M8 15h.3m3.6 0h.3m3.6 0h.3M8 18.5h.3m3.6 0h4.2"/></symbol>
+ <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 3h5q4 0 4 3 0-3 4-3h5v16h-5q-4 0-4 2-1-2-4-2H3zM12 6v15"/></symbol>
+ <symbol id="i-bars" viewBox="0 0 24 24"><path d="M3 21h18M5 17V9h3v8zM11 17V3h3v14zM17 17v-5h3v5z"/></symbol>
+ <symbol id="i-scale" viewBox="0 0 24 24"><path d="M3 19V5m0 14h18M6 14l5-6 4 3 6-7"/></symbol>
+ <symbol id="i-save" viewBox="0 0 24 24"><path d="M5 3h11l5 5v13H3V3h2Zm2 0v6h9V3M7 21v-8h10v8"/></symbol>
+ <symbol id="i-out" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+ <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14a8 3 0 0 0 16 0V5M4 12a8 3 0 0 0 16 0"/></symbol>
+ <symbol id="i-clock" viewBox="0 0 24 24"><path d="M3 4v5h5M3 9a9 9 0 1 1 1 9m8-11v5l4 2"/></symbol>
+ <symbol id="i-settings" viewBox="0 0 24 24"><path d="M2 5h4m4 0h12M2 12h13m4 0h3M2 19h7m4 0h9"/><circle cx="8" cy="5" r="2"/><circle cx="17" cy="12" r="2"/><circle cx="11" cy="19" r="2"/></symbol>
+ <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+ <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.5"/></symbol>
+ <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+ <symbol id="i-stop" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/></symbol>
+ <symbol id="i-grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+ <symbol id="i-expand" viewBox="0 0 24 24"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m-6 0 6-6"/></symbol>
+ <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+ <symbol id="i-spark" viewBox="0 0 24 24"><path d="M3 4h18v13H9l-5 4v-4H3zM7 9h10M7 12h6"/></symbol>
+ <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M10 2h4l1 3 3-1 3 4-2 2v4l2 2-3 4-3-1-1 3h-4l-1-3-3 1-3-4 2-2v-4L3 8l3-4 3 1Z"/></symbol>
+</svg>
+<header><div class="wrap nav">
+ <div class="brand"><img src="/mark.svg" width="32" height="32" alt=""><span>Deposit Renewal Lab</span></div>
+ <nav aria-label="Çalışma alanı">
+  <button id="home" class="current"><svg><use href="#i-grid"/></svg>Genel bakış</button>
+
+  <button id="studioNav"><svg><use href="#i-settings"/></svg><span id="studioTitle">Model Atölyesi</span></button>
+  <button id="connect"><svg><use href="#i-db"/></svg>Veri bağla</button>
+  <button id="history"><svg><use href="#i-clock"/></svg>Kayıtlar</button>
+ </nav>
+ <div class="navEnd"><button id="themeSwitch" type="button"></button><button id="howOpen"><svg><use href="#i-info"/></svg>Nasıl kullanılır</button><button id="prefs" aria-label="Ayarlar" title="Ayarlar"><svg><use href="#i-gear"/></svg>Ayarlar</button></div>
+</div></header>
+<main class="wrap">
+ <div class="heading">
+  <div><h1>Mevduat yenileme</h1><div class="metadata"><button id="sourceTag" type="button">Örnek veri</button><span id="termText"></span></div></div>
+  <div class="actions"><button id="chatNav"><svg><use href="#i-spark"/></svg>AI ile analiz et</button><button id="editInputs"><svg><use href="#i-settings"/></svg>Varsayımlar</button><button id="download" disabled><svg><use href="#i-out"/></svg>JSON indir</button>
+  <button class="primary" id="save" disabled><svg><use href="#i-save"/></svg>Kararı kaydet</button></div>
+ </div>
+ <div id="deskActions"></div>
+ <p id="notice" role="status" hidden></p>
+ <div id="error" class="error" role="alert" hidden></div>
+ <div class="workspace">
+  <div id="report">
+   <section id="trialView" hidden></section>
+   <div class="summary" aria-live="polite">
+    <section><h2>Baz seçimi</h2><strong id="baseChoice">—</strong><p id="baseNote"></p></section>
+    <section><h2>Stresleri geçen seçim</h2><strong id="protectedChoice">—</strong><p id="protectedNote"></p></section>
+    <section><h2>Ek koruma maliyeti</h2><strong id="premium">—</strong><p id="premiumNote"></p></section>
+   </div>
+   <div id="summaryStory"></div>
+   <div id="analysisDesk">
+    <div id="quickLook"><div class="segments" id="tabs" aria-label="Görüntülenen senaryo"></div><div id="scenarioRead"></div></div>
+    <section class="panel flow">
+    <div class="sectionHead"><h2>Fonlama akışı</h2><div id="flowChoice"></div></div>
+    <div id="flowChart"></div>
+    <div class="flowFoot"><p id="flowNote"></p></div>
+   </section>
+   <section id="insights" class="panel"></section>
+    <div id="chartStrip"></div>
+   </div>
+   <section class="panel market" aria-labelledby="marketTitle">
+    <div class="sectionHead"><h2 id="marketTitle">Piyasa karşılaştırması</h2>
+     <div class="actions"><button class="link" id="marketClear" hidden>Kaldır</button>
+      <button id="marketOpen" disabled>Seri bağla</button></div>
+    </div>
+    <p id="marketState" role="status">Kapalı · Seri seçilmedi.</p>
+    <div id="marketValues" hidden>
+     <dl id="marketNumbers"></dl>
+     <p id="marketWarning"></p>
+     <details class="evidence"><summary>Kaynak ve yayım geçmişi</summary><dl id="marketTrace"></dl></details>
+    </div>
+   </section>
+   <section class="panel review" aria-labelledby="reviewTitle">
+    <div class="sectionHead">
+     <h2 id="reviewTitle">Karar açıklaması</h2>
+     <span id="reviewMode" class="badge">Yerel şablon</span>
+    </div>
+    <fieldset id="reviewControls" disabled>
+     <div class="askRow">
+      <select id="question" aria-label="Analiz sorusu"></select>
+      <button id="ask" class="primary">Açıkla<svg><use href="#i-arrow"/></svg></button>
+     </div>
+     <div class="askRow" id="reviewOptions" hidden>
+      <label>Senaryo<select id="reviewScenario"></select></label>
+      <label id="reviewOfferLabel">Teklif<select id="reviewOffer"></select></label>
+     </div>
+     <label class="check" id="providerLabel" hidden><input id="provider" type="checkbox">Bu soru için onaylı sentetik örnekte sağlayıcı sıralamasını dene</label>
+    </fieldset>
+    <p id="reviewMessage" role="status" hidden></p>
+    <div id="reviewResult" hidden>
+     <p id="reviewSummary"></p>
+     <ol id="reviewFacts"></ol>
+     <div id="draft" hidden>
+      <dl id="diff"></dl>
+      <label class="check"><input type="checkbox" id="confirmDraft">Değişikliği inceledim. İlk kararın korunmasını ve yeni kararın ayrı kaydedilmesini onaylıyorum.</label>
+      <div class="actions"><button id="approve" class="primary" disabled>Onayla ve kaydet</button><button id="discard">Vazgeç</button></div>
+     </div>
+     <ul id="reviewWarnings"></ul>
+     <details class="evidence"><summary>Kanıt kimlikleri ve denetim izi</summary><dl id="reviewAudit"></dl></details>
+    </div>
+    <button id="parentRecord" class="link" hidden>İlk kararı aç</button>
+   </section>
+   <section class="panel compare">
+    <div class="sectionHead"><h2>Teklif karşılaştırması</h2><button class="link" id="askOffers"><svg><use href="#i-spark"/></svg>AI ile incele</button></div>
+    <div class="legend"><span>Yenilenen</span><span>İkame</span><span>Açık</span><b id="total"></b></div>
+    <div class="tablebox">
+    <table><thead><tr><th>Teklif</th><th>Fonlama dağılımı</th><th>İkame ihtiyacı</th><th>Dönem maliyeti</th><th>Durum</th></tr></thead><tbody id="offers"></tbody></table>
+    </div>
+    <div class="pager" id="offerPages" hidden></div>
+    <div class="info"><svg><use href="#i-info"/></svg><span id="reason"></span></div>
+   </section>
+   <section class="panel details">
+    <div class="sectionHead"><h2>Fonlama koşulları</h2><span id="view"></span></div>
+    <dl id="constraints"></dl>
+    <details id="stressCompare">
+      <summary>Stresleri karşılaştır</summary>
+      <p class="help" id="stressReference"></p>
+      <ul id="scenarioMatrix"></ul>
+    </details>
+   </section>
+   <details class="panel evidence"><summary>Veri kaynağı ve karar izi</summary><dl id="evidence"></dl></details>
+   <details class="panel evidence" id="auditPanel" hidden>
+    <summary>Denetim geçmişi</summary>
+    <p class="help" id="auditState" role="status"></p>
+    <ol id="auditEvents"></ol>
+    <div class="pager" id="auditPager" hidden></div>
+   </details>
+  </div>
+  <aside id="rail">
+   <section id="copilot" class="panel">
+    <div class="grip gripWidth" id="wGrip" role="separator" aria-orientation="vertical" tabindex="0" aria-controls="chatLog"></div>
+    <div class="chatTop">
+     <h2><svg><use href="#i-spark"/></svg><span id="assistantTitle">Asistan</span></h2>
+     <div class="actions">
+      <button class="icon" id="newChat" aria-label="Yeni sohbet"><svg><use href="#i-plus"/></svg></button>
+      <button class="icon" id="chatHistory" aria-label="Sohbet geçmişi"><svg><use href="#i-clock"/></svg></button>
+      <button class="icon" id="expandChat" aria-label="Sohbeti genişlet"><svg><use href="#i-expand"/></svg></button>
+     </div>
+    </div>
+    <div class="chatSource">
+     <select id="aiSource" aria-label="Sağlayıcı ve model"></select>
+     <button class="icon" id="aiSettings" aria-label="AI bağlantıları"><svg><use href="#i-settings"/></svg></button>
+    </div>
+    <div id="chatLayout">
+     <div id="threads" hidden></div>
+     <div id="conversation">
+      <div id="chatLog" role="log" aria-live="polite"></div>
+      <div id="compose">
+       <div id="follow"></div>
+       <select id="toolPicker"></select>
+       <div id="entry">
+        <textarea rows="2" maxlength="640" id="prompt" aria-label="Mesaj" placeholder="Portföy hakkında bir soru sor…" autocomplete="off"></textarea>
+        <div class="chatBottom"><small id="chatMode"></small>
+         <button class="primary icon" id="sendChat" aria-label="Gönder"><svg><use href="#i-up"/></svg></button>
+         <button class="icon" id="stopChat" hidden aria-label="Durdur"><svg><use href="#i-stop"/></svg></button>
+        </div>
+       </div>
+       <div id="usage"></div>
+      </div>
+     </div>
+    </div>
+    <div class="grip gripHeight" id="hGrip" role="separator" aria-orientation="horizontal" tabindex="0" aria-controls="chatLog"></div>
+    <div class="grip gripBoth" id="bothGrip" aria-hidden="true"></div>
+   </section>
+   <section class="panel params" id="parameters">
+   <div class="sectionHead"><h2><svg><use href="#i-settings"/></svg>Varsayımlar</h2><button class="link" id="reset">Sıfırla</button></div>
+   <form id="controls" novalidate>
+    <fieldset id="settings">
+     <label>Kurum profili<select id="profile"><option value="A">Kurum A · v1</option><option value="B">Kurum B · v1</option><option value="B2">Kurum B · v2</option><option value="custom">Özel profil</option></select></label>
+     <div id="profileInfo"></div>
+     <div id="policy" hidden></div>
+     <div class="two"><label>Valör<input id="start" type="date"></label><label>Vade sonu<input id="end" type="date"></label></div>
+     <label>Baz ikame faizi (%)<input id="funding" inputmode="decimal"></label>
+     <h3>Zorunlu stresler</h3>
+     <div id="stressOptions"></div>
+     <details id="stressDetails"><summary>Stres koşullarını düzenle</summary><div id="stressInputs"></div></details>
+     <div id="confirm" hidden><label class="check"><input type="checkbox" id="termsOk">Yalnız mevcut TRY anapara, ortak valör ve vade, yıllık brüt basit faiz.</label>
+     <label class="check"><input type="checkbox" id="fundingOk">İkame, yenileme sonrası aynı valörde belirtilen sabit faizle çekilebilir.</label></div>
+     <button class="primary full" id="run" type="submit">Yeniden hesapla<svg><use href="#i-arrow"/></svg></button>
+     <p id="fine">ACT/365F · Tutarlar TL cinsindedir.</p>
+    </fieldset>
+   </form>
+   </section>
+  </aside>
+ </div>
+ <footer>Koşullu senaryo analizi. Yenileme payları varsayımdır. Müşteriye teklif gönderilmez.<div id="legal"></div></footer><dialog id="resource"></dialog>
+</main>
+<dialog id="marketDialog" aria-labelledby="marketHeading">
+ <div class="modalhead"><h2 id="marketHeading">Piyasa serisi bağla</h2><button class="icon" data-close aria-label="Kapat"><svg><use href="#i-close"/></svg></button></div>
+ <div class="modalbody">
+  <p class="help">Karar tarihindeki son yayımlanmış gözlemi kullanın. Piyasa serisi teklif sıralamasını değiştirmez.</p>
+  <fieldset id="marketInput">
+   <label>Seri<select id="marketCode"></select></label>
+   <p class="help" id="seriesDescription"></p>
+   <div class="two">
+    <label>Kaynak<select id="marketMethod"><option value="csv">CSV arşivi</option><option value="evds">TCMB EVDS</option></select></label>
+    <label>Karar anı (Türkiye saati)<input type="datetime-local" id="marketAsOf"></label>
+   </div>
+   <div class="two" id="marketDates" hidden>
+    <label>İlk gözlem<input id="marketStart" type="date"></label>
+    <label>Son gözlem<input id="marketEnd" type="date"></label>
+   </div>
+   <label>Yayım arşivi · CSV, noktalı virgül, en çok 1 MiB<input type="file" accept=".csv" id="marketFile"></label>
+   <p id="marketHelp" class="help"></p>
+   <button class="primary full" id="marketApply">Seriyi doğrula ve uygula</button>
+  </fieldset>
+  <p id="marketBusy" role="status" hidden></p><p id="marketError" class="error" role="alert" hidden></p>
+ </div>
+</dialog>
+<dialog id="importDialog" aria-labelledby="importTitle">
+ <div class="modalhead"><h2 id="importTitle">Veri bağla</h2><button class="icon" data-close aria-label="Kapat"><svg><use href="#i-close"/></svg></button></div>
+  <button type="button" id="exportMappings" hidden>Eşlemeleri dışa aktar</button>
+ <div class="modalbody">
+  <div class="segments" id="sourceTabs"><button data-kind="file" aria-pressed="true">Dosya</button><button data-kind="paste">JSON metni</button><button data-kind="registered">Kayıtlı bağlantı</button></div>
+  <p class="help">Her satır bir grup ve teklif çiftini temsil eder. Grup anaparası tekliflerde aynı olmalı. Kişisel bilgi, parola veya token eklemeyin.</p>
+  <div id="filePanel"><label>CSV, JSON, Excel (.xlsx) veya Parquet · en çok 32 MiB ve 500.000 satır<input id="file" type="file" accept=".csv,.json,.xlsx,.parquet"></label>
+   <label id="delimiterLabel">CSV ayracı<select id="delimiter"><option value=";">Noktalı virgül</option><option value=",">Virgül</option><option value="tab">Sekme</option></select></label></div>
+  <div id="pastePanel" hidden><label>JSON dizisi · büyük verileri dosyadan okuyun<textarea id="paste" maxlength="65536" rows="5" spellcheck="false"></textarea></label><button class="link" id="pasteExample">Örnek JSON yerleştir</button></div>
+  <div id="registeredPanel" hidden><p class="help" id="sourceHelp"></p><div class="two"><label>Kaynak<select id="alias"></select></label><label>Veri tarihi<input type="date" id="asOf"></label></div></div>
+  <button id="inspect">Sütunları oku</button>
+  <p id="activity" role="status" hidden></p>
+  <section id="mapping" hidden>
+   <h3 id="rowCount"></h3>
+   <div class="two"><label>Eşleme profili<select id="preset"></select></label><label>Metinlerde sayı biçimi<select id="locale"><option value="tr">Türkçe · 1.234,56</option><option value="en">İngilizce · 1,234.56</option></select></label></div>
+   <div id="fields"></div>
+   <div id="unused"></div>
+   <p class="help">Sayısal Excel hücrelerinde saklanan değeri kullanın. Örneğin %38 hücresi 0,38 saklıyorsa ondalık seçin. Stres eşlemesi isteğe bağlıdır.</p>
+   <label class="check"><input type="checkbox" id="remember"><span id="saveWhere">Yalnızca eşlemeyi bu tarayıcıda sakla</span></label>
+   <input id="presetName" placeholder="Yeni eşleme adı" aria-label="Yeni eşleme adı" maxlength="40" hidden>
+   <label class="check"><input type="checkbox" id="dataOk">Veri mevcut TRY anaparasını içeriyor. Valör ve vade ortak, oranlar yıllık brüt basit. İkame, yenileme sonrası aynı valörde belirtilen sabit faizle çekilebilir.</label>
+   <p class="help" id="importTerms"></p>
+   <button id="apply" class="primary full">Eşlemeyi uygula<svg><use href="#i-arrow"/></svg></button>
+  </section>
+  <p id="importError" class="error" role="alert" hidden></p>
+ </div>
+</dialog>
+<dialog id="historyDialog" aria-labelledby="historyTitle">
+ <div class="modalhead"><h2 id="historyTitle">Kayıtlı kararlar</h2><button class="icon" data-close aria-label="Kapat"><svg><use href="#i-close"/></svg></button></div>
+ <div id="recent" class="modalbody"></div>
+ <div class="pager" id="historyPages" hidden></div>
+</dialog>
+<dialog id="preferences" aria-labelledby="prefTitle">
+ <div class="modalhead"><h2 id="prefTitle">Ayarlar</h2><button class="icon" data-close aria-label="Kapat"><svg><use href="#i-close"/></svg></button></div>
+ <div class="modalbody">
+  <div class="segments"><button id="appearanceTab">Görünüm</button><button id="providerTab">AI bağlantıları</button></div>
+  <div id="appearance">
+   <label>Dil / Language<select id="language"><option value="tr">Türkçe</option><option value="en">English</option></select></label>
+   <label>Tema<select id="theme"><option value="dark">Koyu</option><option value="light">Açık</option></select></label>
+   <label class="check"><input id="quiet" type="checkbox">Hareketi azalt</label>
+   <label class="check"><input id="learnMode" type="checkbox"><span id="learnLabel">Öğrenme modu</span></label>
+   <p class="help">Bu cihazda uygulama efektleri sistem ayarlarından bağımsız çalışır. Dil seçimi hesaplamayı veya dosyanın sayı biçimini değiştirmez.</p>
+  </div>
+  <div id="connections" hidden>
+   <p id="aiPolicy" class="help"></p>
+   <fieldset id="aiFields">
+    <label>Sağlayıcı<select id="backend"></select></label>
+    <div id="oauth" hidden>
+     <button id="signin">ChatGPT ile devam et</button><button id="signout" hidden>Bağlantıyı unut</button>
+     <a id="authLink" rel="noopener noreferrer" target="_blank" hidden>Resmî giriş sayfasını aç</a>
+     <label>Model<select id="catalog"></select></label>
+    </div>
+    <div id="apiFields">
+     <label id="modelChoices" hidden><span id="modelsTitle"></span><select id="remoteModels"></select></label><button type="button" id="reloadModels" hidden></button>
+     <label id="manualModel">Model kimliği<input id="aiModel" maxlength="120" autocomplete="off"></label>
+     <label id="endpointLabel">API adresi<input id="aiEndpoint" autocomplete="off" spellcheck="false"></label>
+     <label>API anahtarı<input id="aiKey" type="password" maxlength="2048" autocomplete="off"></label>
+    </div>
+    <div id="keyBox" hidden>
+     <label class="check"><input type="checkbox" id="keepKey" checked><span id="keyHelp"></span></label>
+     <button type="button" id="forgetKey" hidden></button>
+    </div>
+    <p class="help" id="connectHelp"></p>
+    <details id="aiOptions"><summary id="limitsTitle"></summary><div class="limits">
+     <label>Çağrı bütçesi<input type="number" id="aiCalls" min="1" max="200"></label>
+     <label>Zaman aşımı (sn)<input type="number" id="aiTime" min="1" max="90"></label>
+     <label>Yanıt token sınırı<input type="number" id="aiLimit" min="64" max="2048"></label>
+    </div></details>
+    <details><summary>Tahmini ücret · USD / 1 milyon token</summary>
+     <div class="two"><label>Giriş<input id="unitIn" inputmode="decimal"></label><label>Çıkış<input id="unitOut" inputmode="decimal"></label></div>
+    </details>
+    <p class="help">Bağlantı testi en çok 3 çağrı yapar. Sağlayıcı ücret alabilir.</p>
+    <div class="actions"><button class="primary" id="useAI">Oturuma ekle</button><button id="testAI">Bağlantıyı test et</button><button id="dropAI" class="link">Kaldır</button></div>
+    <section id="goTests" hidden>
+     <p class="help" id="goExplain"></p>
+     <details><summary id="goTitle"></summary><div id="otherModels"></div></details>
+     <button type="button" id="testGo"></button>
+     <div id="goRows" role="status"></div>
+    </section>
+   </fieldset>
+   <p id="aiState" role="status"></p>
+   <div id="testResults"></div>
+   <details id="cliBox"><summary id="cliTitle">CLI köprüleri</summary>
+    <div id="cliArea"></div>
+   </details>
+  </div>
+ </div>
+</dialog>
+<dialog id="studioDialog" aria-labelledby="labTitle"></dialog>
+<dialog id="howDialog"></dialog>
+</body>
+</html>

@@ -1,0 +1,3 @@
+code;name;currency;frequency;rate_type;unit;observed_on;published_at;revision;value;vintage
+TCMB.REPO.1W;Bir Hafta Vadeli Repo İhale Faiz Oranı;TRY;effective;simple;percent;2026-01-23;;;37,00;latest_only
+TCMB.REPO.1W;Bir Hafta Vadeli Repo İhale Faiz Oranı;TRY;effective;simple;percent;2026-10-23;;;36,00;latest_only

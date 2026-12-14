@@ -1,0 +1,5 @@
+[
+  {"offer":"s1","rate":0.35,"group":"pool","principal":100000000,"retention":0.60,"joint":0.50,"severe":0.50},
+  {"offer":"s2","rate":0.38,"group":"pool","principal":100000000,"retention":0.80,"joint":0.70,"severe":0.70},
+  {"offer":"s3","rate":0.40,"group":"pool","principal":100000000,"retention":0.90,"joint":0.80,"severe":0.80}
+]
