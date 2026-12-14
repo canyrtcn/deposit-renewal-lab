@@ -1,10 +1,9 @@
 """Run the new workspace against temporary data. Provider I/O is simulated."""
 import argparse
 import asyncio
-from html import unescape
+from base64 import b64decode
 import json
 from pathlib import Path
-import re
 import shutil
 import subprocess
 import tempfile
@@ -13,6 +12,7 @@ import time
 import httpx
 
 from tests.headless import chrome_path, configure
+from tests.launch_headless import FLAGS, devport, new_tab, shutdown, size, wait
 from tests.support import ROOT, serving
 
 
@@ -48,20 +48,29 @@ def run(out, cases=None, setup_app=setup, server=serving):
         p = Path(tmp)
         with server(p / "qa.db", configure=setup_app) as client:
             for mode, w, h in screens:
+                profile = p / mode
                 screen = p / (mode + ".png")
-                process = subprocess.run([chrome_path(), "--headless=new", "--force-prefers-reduced-motion",
-                    f"--user-data-dir={p / mode}", "--no-first-run", "--no-default-browser-check",
+                # Wait for the DOM probe over CDP. Virtual time can fast-forward polling
+                # loops ahead of local HTTP/SSE responses or stall on pending fetches.
+                proc = subprocess.Popen([chrome_path(), "--headless=new", "--force-prefers-reduced-motion",
+                    f"--user-data-dir={profile}", "--no-first-run", "--no-default-browser-check",
                     "--disable-background-networking", "--no-proxy-server", "--disable-sync", "--disable-gpu",
                     "--disable-extensions", "--disable-component-update", "--disable-default-apps",
                     "--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1", "--force-device-scale-factor=1",
-                    "--disk-cache-size=1048576", f"--window-size={w},{h}", "--virtual-time-budget=16000",
-                    "--dump-dom", f"--screenshot={screen}", client.url+f"/viewport?w={w}&h={h}&mode={mode}"],
-                    capture_output=True, timeout=50, creationflags=getattr(subprocess,"CREATE_NO_WINDOW",0))
-                result = re.search(r'<output id="qa-result" hidden="">(.*?)</output>', process.stdout.decode("utf8","replace"),re.S)
-                assert result, process.stderr[-300:]
-                data = json.loads(unescape(result[1]))
+                    "--disk-cache-size=1048576", "--remote-debugging-port=0", f"--window-size={w},{h}",
+                    client.url+f"/viewport?w={w}&h={h}&mode={mode}"],
+                    stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, creationflags=FLAGS)
+                tab = None
+                try:
+                    tab = new_tab(devport(profile), {})
+                    size(tab, w, h)
+                    raw = wait(lambda: tab.js("document.getElementById('qa-result')?.textContent"), seconds=55)
+                    data = json.loads(raw)
+                    screen.write_bytes(b64decode(tab.call("Page.captureScreenshot", format="png")["data"]))
+                finally:
+                    shutdown(proc, tab)
                 print(data, flush=True)
-                assert process.returncode == 0 and data.get("ok") and data["width"] == w
+                assert data.get("ok") and data["width"] == w, data
                 assert screen.read_bytes()[:8] == b"\x89PNG\r\n\x1a\n"
                 if out:
                     out.mkdir(parents=True, exist_ok=True)
