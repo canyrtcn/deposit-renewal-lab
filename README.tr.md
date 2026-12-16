@@ -85,6 +85,8 @@ Kontrol Merkezi'nde **TR** seçip **Çalışma alanını aç** düğmesine bası
 
 Baz senaryoda uygun teklifler arasında en düşük maliyeti **%38** sağlar. Birleşik stresi de geçen tek teklif **%40**. Bu korunmanın maliyeti **96.438,36 TL**. Motor yıllık gider farkını tam hassasiyetle alır ve vadeye uyarlar. İşlem (40.500.000 − 39.400.000) × 32 / 365 şeklindedir. Tablodaki yuvarlanmış tutarları çıkarırsanız bir kuruş daha az bulursunuz.
 
+Korunma maliyeti, baz senaryodaki ek faiz giderini ölçer; olası likidite açığının büyüklüğünü değil.
+
 ### Motor kararı nasıl veriyor?
 
 1. **Yenileme.** Her grubun anaparasını varsayılan yenileme payıyla çarpın. Toplamı bankada kalan `R` tutarıdır. Toplam anapara `P` ise ayrılan paranın yerine bulunacak kaynak, yani ikame ihtiyacı `N = P − R` olur.

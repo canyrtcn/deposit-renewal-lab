@@ -85,6 +85,8 @@ A synthetic treasury book has **TRY 100 million** maturing on 14 December 2026. 
 
 **38%** wins in the base case. **40%** is the only offer that also passes the joint stress. Its additional interest cost, the protection premium, is **TRY 96,438.36**. The engine prorates the exact annual cost difference, (40,500,000 − 39,400,000) × 32 / 365. Subtracting the two displayed amounts would give one kuruş less.
 
+The protection premium measures additional base-case interest, not the size of a possible liquidity shortfall.
+
 ### How the engine decides
 
 1. **Renewal.** Multiply each group's principal by its assumed renewal share. Sum the amounts to get retained principal `R`. For total principal `P`, replacement need is `N = P − R`.
