@@ -51,7 +51,7 @@ py -3.12 -m venv .venv
 
 ### macOS ve Linux
 
-**İki sistemde de kaynak koddan.** Python 3.12 veya üzeriyle `start.py` dosyasının bulunduğu klasörde çalıştırın. Linux dağıtımınızda `venv` desteği eksikse önce onu kurun.
+**İki sistemde de kaynak koddan.** Python 3.12 veya üzeriyle `start.py` dosyasının bulunduğu klasörde çalıştırın. Linux dağıtımınızda `venv` desteği eksikse önce onu kurun. Desteklenen daha yeni bir Python sürümü kullanıyorsanız `python3.12` yerine o sürümün çalıştırılabilir dosya adını yazın.
 
 ```sh
 python3.12 -m venv .venv

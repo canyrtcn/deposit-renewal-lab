@@ -51,7 +51,7 @@ py -3.12 -m venv .venv
 
 ### macOS and Linux
 
-**From source on either system.** In the directory containing `start.py`, run the following with Python 3.12 or later. On Linux, install your distribution's `venv` support if missing.
+**From source on either system.** In the directory containing `start.py`, run the following with Python 3.12 or later. On Linux, install your distribution's `venv` support if missing. If you use a newer supported Python version, replace `python3.12` with its executable name.
 
 ```sh
 python3.12 -m venv .venv
